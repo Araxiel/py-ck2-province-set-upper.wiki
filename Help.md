@@ -1,5 +1,12 @@
-## How To Use
-### Set-Up
+##### Table of Contents  
+|  Table of Contents    |
+|-----------------------|
+| [Set Up](#set-up)   |
+| [The Tool](#the-tool) |
+| [Export](#export)     |
+| [Usage](#usage)       |
+
+## Set Up
 Everything is pretty self-explanatory. Create a `.csv` file with the following pattern:
 ```
 Carcossa;Carcossa;Arkham;Rylhe;Stratham;x;
