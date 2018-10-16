@@ -17,7 +17,7 @@ Smallvillage;Stevenbay;Sometown;Lastfarm;x;
 The first entry is the name of the county, every subsequent entry is the individual baronies, the x marks the end.
 The best way is to have a separate excel spreadsheet for the project with all the important information, an example can be seen [here](https://github.com/Araxiel/CK2-Lantisa/blob/v0.0.2/Lantisa/map/Provinces.xlsx) or [here](https://github.com/JonStryker/Witcher/blob/master/MOD/Witcher/map/provinceDef.xls).
 ### The Tool
-Simply load the `.csv` file and adjust the settings as needed:
+Start the tool with **ProvinceSetUpper.py**. Once opened, simply load the `.csv` file and adjust the settings as needed:
 #### Settings
 - Start ID: The ID of the first province in the list.
 - Religion, Culture, Terrain: The religion/culture/terrain all provinces will share. 
