@@ -32,7 +32,12 @@ _Hint: The settings are not case sensitive and will always create lower case out
 Once everything is set, just click on Write, and all the appropriate files will populated the output folder (will be created when).
 ### Usage
 Now that all the files exist, simply move them over into your mod.
-- The `history/` files can be moved over as-is.
+- The `history/` and `gfx` files can be moved over as-is.
 - The contents of the `localisation`, `landed_titles` and `province_setup` should be copied into their relative files.
 
-While you can play with all the created files, they should be seen as a foundation and further refinement should be done by hand.
+
+While you can play with all the created files, they should be seen as a foundation and further refinement should be done by hand where wanted or needed.
+
+### Apart from these files, what else is needed if I want to make a working map?
+Best is you check out the [Map modding](https://ck2.paradoxwikis.com/Map_modding) entry on the wiki. This tool basically takes care of most of the [Adding a province](https://ck2.paradoxwikis.com/Map_modding#Adding_a_province) step, which is the most time-consuming and annoying step.
+Apart from those files, keep in mind you obviously still need to make the actual map(s) and don't forget to take care of [`definition.csv`](https://ck2.paradoxwikis.com/Map_modding#Definition) and to update [`default.map`](https://ck2.paradoxwikis.com/Map_modding#default.map).
