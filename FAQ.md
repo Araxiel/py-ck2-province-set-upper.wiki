@@ -1,7 +1,7 @@
 #### It doesn't work
 This is useless, you need to be more precise.
-#### I click on _ProvinceSetUpper.py_ but nothing happens/what do I use to open it with?
-Make sure you have Python framework installed. Especially [Python 3.7.0](https://www.python.org/downloads/release/python-370/).
+#### ~I click on _ProvinceSetUpper.py_ but nothing happens/what do I use to open it with?~
+~Make sure you have Python framework installed. Especially [Python 3.7.0](https://www.python.org/downloads/release/python-370/).~ Just use the executable.
 #### The output is weird and garbled
 Make sure the `.csv` file is properly set up, according to the [Set-Up step explained in the help](https://github.com/Araxiel/CK2-Province_Set-Upper/wiki/Help#set-up).
 #### It crashes when I try to type into the Start ID
