@@ -14,6 +14,8 @@ If it's not [already in the works or thought of](https://github.com/Araxiel/CK2-
 No idea. If I'm not updating it, you're welcome to shot me a message and fork the repo, repair it and do a pull request.
 #### Why are there no `history\titles` files being generated for baronies?
 Baronies are unplayable and thus are automatically populated by random lowborns and barons at gamestart and often have open-elective succession law, meaning there is no history for them. This means around 85% of baronies don't need a history file; if you want to give a specific barony to a specific character, then it's easiest to just do that by hand.
+#### Setupper is not even a real word
+Your face is not even a real word
 #### Do I need to credit you?
 If you use it to make a map, credit is not *needed*, but it would be nice and boost my ego if you do. And shot me a message while you're at it, I'm always curious what people create.
 For everything else, see the [GNU-GPL-3.0](https://github.com/Araxiel/CK2-Province_Set-Upper/blob/master/docs/LICENSE)
