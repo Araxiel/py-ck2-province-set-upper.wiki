@@ -1,13 +1,15 @@
 #### It doesn't work
-This is useless, you need to be more precise.
+This is useless, you need to be more precise. File a [Bug-Report](https://github.com/Araxiel/CK2-Province_Set-Upper/issues/new?template=bug_report.md). Also, that's not a question.
 #### ~I click on _ProvinceSetUpper.py_ but nothing happens/what do I use to open it with?~
-~Make sure you have Python framework installed. Especially [Python 3.7.0](https://www.python.org/downloads/release/python-370/).~ Just use the executable.
+~Make sure you have Python framework installed. Especially [Python 3.7.0](https://www.python.org/downloads/release/python-370/).~ Just use the executable bundled with the current [Release](https://github.com/Araxiel/CK2-Province_Set-Upper/releases)
 #### The output is weird and garbled
-Make sure the `.csv` file is properly set up, according to the [Set-Up step explained in the help](https://github.com/Araxiel/CK2-Province_Set-Upper/wiki/Help#set-up).
-#### It crashes when I try to type into the Start ID
-Known, see [GH-8](https://github.com/Araxiel/CK2-Province_Set-Upper/issues/8). Make sure you're only typing proper numbers.
+That's not a question. Make sure the `.csv` file is properly set up, according to the [Set-Up step explained in the help](https://github.com/Araxiel/CK2-Province_Set-Upper/wiki/Help#set-up).
+#### ~~It crashes when I try to type into the Start ID~~
+~~Known, see [GH-8](https://github.com/Araxiel/CK2-Province_Set-Upper/issues/8). Make sure you're only typing proper numbers.~~ Fixed
 #### Why is there a comment with the rgb right behind the actual entry?
-I'm using a plugin in Atom that automatically colours that text in the proper colour, allowing me to see that colour value right within the editor.
+That's the proper rgb value notation method. I'm also using a plugin in Atom that automatically colours that text in the proper colour, allowing me to see that colour value right within the editor.
+#### Will there be a feature that takes care of [X]?
+If it's not [already in the works or thought of](https://github.com/Araxiel/CK2-Province_Set-Upper/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) then...maybe? Who knows. You're welcome to [complain with a feature request](https://github.com/Araxiel/CK2-Province_Set-Upper/issues/new?template=feature_request.md)
 #### A CK2 update came out and broke this tool, when will the update be released?
 No idea. If I'm not updating it, you're welcome to shot me a message and fork the repo, repair it and do a pull request.
 #### Why are there no `history\titles` files being generated for baronies?
